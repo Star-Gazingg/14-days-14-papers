@@ -11,9 +11,13 @@ Reading and computational exploration of 14 papers in neuroscience in 14 days.
 ##Papers:
 
 1- A Quantitative Description Of Membrane Current And Its Application To Conduction And Excitation In Nerve | A. L. Hodgkin & A. F. Huxley | 1952
+
 2- Single Neuron Dynamics And Computation | Nicolas Brunel, Vincent Hakim & Magnus JE Richardson | 2014
+
 3- Synaptic Computation | L. F. Abbot & Wade. G. Regehr | 2004
+
 4- Synaptic Plasticity: Taming The Beast | L. F. Abbot & Sacha B. Nelson | 2000
+
 5–14. Coming soon.
 
 ##Tools:
